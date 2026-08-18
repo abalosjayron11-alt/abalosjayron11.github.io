@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanaw Farm & Resthouse - Booking Made Easy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>🏔️ TANAW FARM & RESTHOUSE</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Booking Made Easy! 🍃</h1>
+            <p>Enjoy your nature getaway in just a few simple steps</p>
+            <a href="#booking" class="cta-button">Book Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Welcome to Tanaw Farm and Resthouse Mt. Balagbag</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Perfect Nature Getaway Awaits</h3>
+                    <p>Escape the hustle and bustle of city life and immerse yourself in the serene beauty of nature. Tanaw Farm & Resthouse offers the perfect retreat for families, friends, and nature enthusiasts.</p>
+                    <ul class="features">
+                        <li>✓ Comfortable and cozy accommodations</li>
+                        <li>✓ Farm activities and experiences</li>
+                        <li>✓ Beautiful mountain views</li>
+                        <li>✓ Peaceful and relaxing atmosphere</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem & Solution Section -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="ps-grid">
+                <div class="ps-card problem">
+                    <h3>❌ PROBLEM:</h3>
+                    <p>The booking process is complicated and difficult to understand</p>
+                </div>
+                <div class="ps-card solution">
+                    <h3>✅ SOLUTION:</h3>
+                    <ul>
+                        <li>Simplify the online booking process</li>
+                        <li>Develop a user-friendly booking guide</li>
+                        <li>Create step-by-step booking tutorials</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Guide Section -->
+    <section class="booking-guide">
+        <div class="container">
+            <h2>Step-by-Step Booking Guide</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Visit Our Website</h4>
+                    <p>Scan the QR code or go to tanawfarm.ph and explore our site to learn about our farm and resthouse.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Fill Out Booking Form</h4>
+                    <p>Go to the "Book Now" section and fill out the booking form with your details.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Submit Your Request</h4>
+                    <p>Review your details and click "Submit" to send your booking request.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Wait for Confirmation</h4>
+                    <p>We will check availability and get back to you as soon as possible.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h4>Payment</h4>
+                    <p>Once confirmed, you will receive payment instructions. Send your payment via GCash or Bank Transfer.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">6</div>
+                    <h4>Booking Confirmed!</h4>
+                    <p>After payment is verified, your booking is confirmed. See you soon!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="booking-form-section">
+        <div class="container">
+            <h2>Book Your Stay</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests *</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select number of guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7+">7+ Guests</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="cottage">Cottage (Optional)</label>
+                    <select id="cottage" name="cottage">
+                        <option value="">Select cottage type</option>
+                        <option value="deluxe">Deluxe</option>
+                        <option value="standard">Standard</option>
+                        <option value="family">Family</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Looking forward to our stay!"></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Submit Request</button>
+            </form>
+            <div id="successMessage" class="success-message" style="display: none;">
+                <h3>✅ Request Received!</h3>
+                <p>Thank you for your booking request. We will confirm your booking and contact you shortly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h4>📞 Phone</h4>
+                    <p>0917-123-4567</p>
+                </div>
+                <div class="contact-item">
+                    <h4>📧 Email</h4>
+                    <p>juan@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <h4>📍 Location</h4>
+                    <p>Mt. Balagbag, Rizal</p>
+                </div>
+                <div class="contact-item">
+                    <h4>💳 Payment Methods</h4>
+                    <p>GCash • Bank Transfer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Thank you for choosing Tanaw Farm and Resthouse Mt. Balagbag!</p>
+            <p>We can't wait to welcome you! 💚</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
